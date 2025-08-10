@@ -1,0 +1,6 @@
+@RetailerLedger.API_HostAddress = http://localhost:5259
+
+GET {{RetailerLedger.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

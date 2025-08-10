@@ -1,0 +1,26 @@
+## Ignore Visual Studio temporary files, build results, and caches
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+.vscode/
+
+## Ignore build results
+[Dd]ebug/
+[Rr]elease/
+[Bb]uild/
+[Aa]rtifacts/
+[Pp]ublish/
+
+## Ignore project files
+**/[Oo]bj/
+**/[Bb]in/
+
+# Ignore other files
+*.log
+*.temp
+*.tmp
+
+# Rider files
+.idea/
